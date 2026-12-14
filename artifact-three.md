@@ -96,6 +96,10 @@ Security testing verified successful and unsuccessful authentication attempts, u
 
 ![Registered candidates and disabled registration controls](images/artifact-three/dashboard-candidates.png)
 
+## AI Usage Disclosure
+
+I used ChatGPT and Claude for brainstorming, troubleshooting, and exploring potential solutions. I was responsible for the final code, implementation, testing, and all design decisions.
+
 *Figure 11. Registered candidates and disabled registration controls.*
 
 [Home](./) | [Software Design](artifact-one.html) | [Algorithms](artifact-two.html) | [Databases](artifact-three.html)
