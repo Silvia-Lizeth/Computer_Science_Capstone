@@ -46,7 +46,3 @@ Android inventory management: Java, SQLite, priority queue and restocking decisi
 Grazioso Salvare: MongoDB, Python, Dash, database design and backend security.
 
 Together, these artifacts demonstrate my growth in problem-solving, design decisions, iterative testing, and recognizing the limitations of a project within available resources.
-
-## AI Usage Disclosure
-
-I used OpenAI's ChatGPT to assist with organizing and refining my portfolio. The experiences, opinions, reflections, and professional goals presented are my own.
