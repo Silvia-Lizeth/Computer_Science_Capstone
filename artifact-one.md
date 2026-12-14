@@ -49,3 +49,7 @@ The decision to defer rotation and scaling functionality reflects the importance
 *Figure 3. Independently repositioned objects.*
 
 [Home](./) | [Software Design](artifact-one.html) | [Algorithms](artifact-two.html) | [Databases](artifact-three.html)
+
+## AI Usage Disclosure
+
+I used ChatGPT and Visual Studio's built-in GitHub Copilot for brainstorming, troubleshooting, and exploring potential solutions. I was responsible for the final code, implementation, testing, and all design decisions.
