@@ -18,9 +18,39 @@ The CS 340 dashboard was expanded to five collections: animals, rescue_candidate
 - [Enhanced code](artifacts/artifact-three/enhanced.zip)
 - [Final narrative (Word)](narratives/artifact-three.docx)
 
-## Course Outcomes
+## Course Outcomes Demonstrated
 
-Course Outcomes One, Four and Five: shared organizational records, database development and security mindset.
+### Outcome 1 – Collaboration and Organizational Decision-Making
+
+The expanded database provides a centralized structure for maintaining rescue candidate information, assessments, and status history. These records can support collaboration between rescue operations managers, animal trainers, and rescue coordinators. Preserving historical evaluations and identifying the users responsible for status changes supports accountability and more informed organizational decisions.
+
+### Outcome 2 – Professional Communication
+
+The dashboard communicates animal shelter information through interactive tables, rescue filters, charts, and geographic visualizations. The administrative utility provides clear instructions, validation messages, and feedback when managing application accounts. Database documentation, contextual code comments, and testing results communicate the purpose and functionality of the enhancements to future developers and stakeholders.
+
+### Outcome 3 – Algorithmic Solutions and Design Trade-offs
+
+Database indexes were selected to support efficient record retrieval and enforce uniqueness where appropriate. A compound unique index prevents duplicate candidate registrations for the same rescue specialization while allowing an animal to be considered for multiple specializations. Design decisions also considered the trade-offs between preserving historical records, maintaining data integrity, and introducing additional application complexity.
+
+### Outcome 4 – Computing Practices, Techniques, and Tools
+
+The enhancement demonstrates the application of MongoDB, Python, Dash, schema validation, indexing, and database development practices. Incremental development and testing were used to verify database validation, candidate registration, assessment recording, historical record retrieval, and compatibility with the existing dashboard. All 10,000 original animal records were preserved.
+
+### Outcome 5 – Security Mindset
+
+Security vulnerabilities were identified and addressed through multiple layers of protection, including:
+
+- MongoDB authentication.
+- Separate administrative and application database accounts.
+- Database credentials stored outside the source code.
+- Secure application password hashing.
+- Password requirements and input validation.
+- Backend role-based permission verification.
+- Account activation and deactivation.
+- Restrictions on bulk updates and deletions.
+- Protection against deleting animals associated with rescue candidates.
+
+Security testing verified successful and unsuccessful authentication attempts, unauthorized access restrictions, and authorized database modifications. Dashboard authentication and session management remain future enhancements. Candidate registration was disabled in the final dashboard to prevent unauthenticated modifications. Additional database-level permission separation and application-level read restrictions would further strengthen security. Recognizing these limitations demonstrates the importance of evaluating security risks throughout the software development life cycle.
 
 ## Enhancement Evidence
 
