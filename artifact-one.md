@@ -18,9 +18,21 @@ The original CS 330 scene was enhanced with modular object management, independe
 - [Enhanced code](artifacts/artifact-one/enhanced.zip)
 - [Final narrative (Word)](narratives/artifact-one.docx)
 
-## Course Outcomes
+## Course Outcomes Demonstrated
 
-Course Outcomes Three and Four: object-oriented design, algorithmic evaluation, and iterative testing.
+### Outcome 2 – Professional Communication
+
+The addition of console instructions, descriptive object names, contextual code comments, and supporting documentation improves communication with both users and future developers. The application provides clear instructions for interacting with the scene without requiring users to review the source code.
+
+### Outcome 3 – Algorithmic Solutions and Design Trade-offs
+
+The enhanced object-oriented design separates individual object properties from rendering operations. Direct vector indexing allows object selection in O(1) time, while restoring all interactive objects requires O(n) time. Design decisions considered code reuse, efficiency, maintainability, and the complexity of implementing additional functionality.
+
+### Outcome 4 – Computing Practices, Techniques, and Tools
+
+The enhancement demonstrates the application of C++, OpenGL, object-oriented programming, modular design, and resource management. Incremental development and regression testing were used to verify that the new functionality did not negatively affect the original scene, textures, lighting, or camera controls.
+
+The decision to defer rotation and scaling functionality reflects the importance of balancing project requirements, available resources, and software reliability.
 
 ## Enhancement Evidence
 
