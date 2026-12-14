@@ -43,7 +43,7 @@ My portfolio represents not only the technical skills I have developed but also 
 
 ## Code Review
 
-[Watch my code review presentation](VIDEO_URL_HERE)
+[Watch my code review presentation(https://youtu.be/2eKCEy6SLC4)]
 
 ## Portfolio Artifacts
 
