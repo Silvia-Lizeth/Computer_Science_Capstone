@@ -43,7 +43,9 @@ My portfolio represents not only the technical skills I have developed but also 
 
 ## Code Review
 
-[Watch my code review presentation(https://youtu.be/2eKCEy6SLC4)]
+## Code Review
+
+[Watch My Code Review Presentation on YouTube](https://youtu.be/2eKCEy6SLC4)
 
 ## Portfolio Artifacts
 
