@@ -8,7 +8,8 @@ Computer Science | Software Engineering | SNHU
 
 ## Professional Self-Assessment
 
-Completing my Bachelor of Science in Computer Science with a concentration in Software Engineering represents an important personal and professional accomplishment. After completing my associate degree in 2019, I returned to school while working full-time. My coursework expanded my understanding of the technologies I encounter as a Systems Administrator and Care Team Supervisor in telecommunications.
+Completing my Bachelor of Science in Computer Science with a concentration in Software Engineering represents an important personal and professional accomplishment. After completing my associate degree in 2019, I took several years away from school before deciding to continue my education. Returning to school while working full-time and balancing multiple courses each term was challenging, but it also reinforced my commitment to continuing to learn and grow professionally.
+I currently work as a Systems Administrator and Care Team Supervisor for a small telecommunications company. Although I entered the program with professional experience in technology, my coursework provided me with a better understanding of the principles behind many of the technologies I encounter at work. It also introduced me to areas of computer science that I had limited experience with, including mobile application development, computational graphics, reverse engineering, embedded systems, and full-stack development.
 
 ### Collaboration and Communication
 
