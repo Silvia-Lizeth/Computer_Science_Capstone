@@ -63,3 +63,7 @@ Stronger password requirements, input validation, logout functionality, and rest
 *Figure 5. New account password requirements.*
 
 [Home](./) | [Software Design](artifact-one.html) | [Algorithms](artifact-two.html) | [Databases](artifact-three.html)
+
+## AI Usage Disclosure
+
+I used ChatGPT and Claude for brainstorming, troubleshooting, and exploring potential solutions. I was responsible for the final code, implementation, testing, and all design decisions.
